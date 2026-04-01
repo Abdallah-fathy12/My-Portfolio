@@ -1,0 +1,10 @@
+.head-name {
+    text-align: center;
+}
+.about img {
+    width: 400px;
+    height: 300px;
+}
+.about-skills , .project , .fresh-cart , .contact {
+    color: red;
+}

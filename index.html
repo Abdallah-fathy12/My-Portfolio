@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="head-name">Abdallah Fathy Mohamed Farag</h1>
+        <hr>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <hr><br>
+    </header>
+    <main>
+        <!-- About & Skills Section -->
+        <section class="about">
+            <h3 class="about-skills">About & Skills</h3>
+            <img src="images/Abdo.jpeg" alt="myportfolio photo">
+            <p>
+                I am a fresh graduate passionate about web development...
+            </p>
+            <!-- my Skills -->
+            <ul>
+                <li>Frontend
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JS</li>
+                        <li>TS</li>
+                        <li>React.js</li>
+                        <li>Next.js</li>
+                    </ul>
+                </li>
+                <li>Backend
+                    <ul>
+                        <li>PHP</li>
+                        <li>SQL
+                            <ul>
+                                <li>MySQL</li>
+                            </ul>
+                        </li>
+                        <li>NoSQL
+                            <ul>
+                                <li>MongoDB</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>Deplyment
+                    <ul>
+                        <li>Vercel</li>
+                        <li>GitHub</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+        <hr>
+        <!-- Projects -->
+        <section>
+            <h3 class="project">My Projects :</h3>
+            <article>
+                <h3 class="fresh-cart">Fresh Cart</h3>
+                <p>This is my final project in Route Academy</p>
+                <a href="https://my-project-phi-virid.vercel.app" target="_blank">View My Project</a>
+            </article>
+        </section>
+        <hr>
+        <!-- Contact Form -->
+        <search>
+            <h3 class="contact">Contact Us</h3>
+            <form method="get">
+
+                <label for="UName">Name:</label>
+                <input type="text" name="UName" id="UName">
+                <br>
+                <label for="UEmail">Email:</label>
+                <input type="email" name="UEmail" id="UEmail" required>
+                <br>
+                <label for="UPassword">Password:</label>
+                <input type="password" name="UPassword" id="UPassword" required>
+                <br>
+                <label for="URePassword">RePassword:</label>
+                <input type="password" name="URePassword" id="URePassword" required>
+                <br>
+                <label>Inquiry Type:</label>
+                <select>
+                    <option>Hire</option>
+                    <option>General</option>
+                    <option>Feedback</option>
+                </select>
+                <br>
+                <textarea cols="40" rows="10">Message Here.....</textarea>
+                <br>
+                <button type="submit">Send</button>
+
+            </form>
+        </search>
+    </main>
+
+
+</body>
+
+</html>
